@@ -9,7 +9,7 @@ We cover the topic of Deep Movement Primitives which belongs to a bigger family 
 ### Tutorials 
 * [ICML Tutorial on Imitation Learning](https://www.youtube.com/watch?v=WjFdD7PDGw0)
 
-### Courses]
+### Courses
 
 * [Imitation Learning for Robotics, Winter 2019, CSC2621](http://www.cs.toronto.edu/~florian/courses/imitation_learning/)
 * [Deep Reinforcement Learning, Spring 2017](https://rll.berkeley.edu/deeprlcoursesp17/)
@@ -25,3 +25,10 @@ We cover the topic of Deep Movement Primitives which belongs to a bigger family 
 * [Powell, Approximate Dynamic Programming](http://adp.princeton.edu/)
 ### Misc
 * [Collection of deep learning resources](http://adp.princeton.edu/)
+
+### Related Materials
+John's lecture series at MLSS
+[Lecture](https://www.youtube.com/watch?v=aUrX-rP_ss4) 1: intro, derivative-free optimization
+[Lecture](https://www.youtube.com/watch?v=oPGVsoBonLM) 2: score function gradient estimation and policy gradients
+[Lecture](https://www.youtube.com/watch?v=rO7Dx8pSJQw) 3: actor critic methods
+[Lecture](https://www.youtube.com/watch?v=gb5Q2XL5c8A) 4: trust-region and natural gradient methods, open problems
