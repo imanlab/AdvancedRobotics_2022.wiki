@@ -18,10 +18,10 @@ We cover the topic of Deep Movement Primitives which belongs to a bigger family 
 * [Machine Learning: 2014-2015](https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/)
 ### Relevant books
 * [Deep Learning](http://www.deeplearningbook.org/)
-* (Sutton & Barto, Reinforcement Learning: An Introduction)[http://webdocs.cs.ualberta.ca/~sutton/book/the-book.html]
-* (Szepesvari, Algorithms for Reinforcement Learning)[http://www.ualberta.ca/~szepesva/RLBook.html]
-* (Bertsekas, Dynamic Programming and Optimal Control, Vols I and II)[http://www.athenasc.com/dpbook.html]
-* (Puterman, Markov Decision Processes: Discrete Stochastic Dynamic Programming)[https://rll.berkeley.edu/deeprlcoursesp17/#:~:text=Puterman%2C%20Markov%20Decision%20Processes%3A%20Discrete%20Stochastic%20Dynamic%20Programming]
-* (Powell, Approximate Dynamic Programming)[http://adp.princeton.edu/]
+* [Sutton & Barto, Reinforcement Learning: An Introduction](http://webdocs.cs.ualberta.ca/~sutton/book/the-book.html)
+* [Szepesvari, Algorithms for Reinforcement Learning](http://www.ualberta.ca/~szepesva/RLBook.html)
+* [Bertsekas, Dynamic Programming and Optimal Control, Vols I and II](http://www.athenasc.com/dpbook.html)
+* [Puterman, Markov Decision Processes: Discrete Stochastic Dynamic Programming](https://rll.berkeley.edu/deeprlcoursesp17/#:~:text=Puterman%2C%20Markov%20Decision%20Processes%3A%20Discrete%20Stochastic%20Dynamic%20Programming)
+* [Powell, Approximate Dynamic Programming](http://adp.princeton.edu/)
 ### Misc
-* (Collection of deep learning resources)[http://adp.princeton.edu/]
+* [Collection of deep learning resources](http://adp.princeton.edu/)
