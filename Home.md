@@ -9,7 +9,8 @@ We cover the topic of Deep Movement Primitives which belongs to a bigger family 
 ### Tutorials 
 * [ICML Tutorial on Imitation Learning](https://www.youtube.com/watch?v=WjFdD7PDGw0)
 
-### Courses
+### Courses]
+
 * [Imitation Learning for Robotics, Winter 2019, CSC2621](http://www.cs.toronto.edu/~florian/courses/imitation_learning/)
 * [Deep Reinforcement Learning, Spring 2017](https://rll.berkeley.edu/deeprlcoursesp17/)
 * [Reinforcement learning](https://www.davidsilver.uk/teaching/)
